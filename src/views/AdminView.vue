@@ -24,7 +24,7 @@
 <script setup>
 import { db } from "@/db.js";
 
-const VERSION = '1.0.1'
+const VERSION = '1.0.2'
 import InicializarBD from "@/components/InicializarBD.vue";
 import DescargarCSV from "@/components/DescargarCSV.vue";
 

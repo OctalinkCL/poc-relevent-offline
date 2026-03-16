@@ -12,11 +12,20 @@
   <!-- Panel de resultado -->
   <div class="pa-4" style="min-height: 200px;">
     <!-- Estado vacío -->
-    <div v-if="!personaEncontrada && !rutNoEncontrado" class="d-flex flex-column align-center justify-center"
+    <div v-if="!personaEncontrada && !personaYaRegistrada && !rutNoEncontrado" class="d-flex flex-column align-center justify-center"
       style="min-height: 160px;">
       <v-icon size="48" color="grey-lighten-1">mdi-qrcode-scan</v-icon>
       <p class="text-grey-lighten-1 mt-2">Escanea un QR para comenzar</p>
     </div>
+
+    <!-- Ya registrada -->
+    <v-alert v-else-if="personaYaRegistrada" type="warning" variant="tonal" prominent>
+      <div class="font-weight-bold">Ya registrada</div>
+      <div><strong>{{ personaYaRegistrada.nombre }}</strong> ({{ personaYaRegistrada.rut }}) ya tiene ingreso.</div>
+      <template #append>
+        <v-btn variant="text" icon="mdi-close" @click="personaYaRegistrada = null" />
+      </template>
+    </v-alert>
 
     <!-- Persona encontrada -->
     <div v-else-if="personaEncontrada">
@@ -75,6 +84,7 @@ import EscanerQR from '@/components/EscanerQR.vue'
 const personas = ref([])
 const registros = ref([])
 const personaEncontrada = ref(null)
+const personaYaRegistrada = ref(null)
 const rutNoEncontrado = ref(null)
 
 const { loading, registrar: _registrar } = useRegistro()
@@ -91,6 +101,7 @@ onMounted(async () => {
 
 function onQrScanned(rawValue) {
   personaEncontrada.value = null
+  personaYaRegistrada.value = null
   rutNoEncontrado.value = null
   let rut = null
   try {
@@ -99,10 +110,12 @@ function onQrScanned(rawValue) {
     rut = rawValue
   }
   const persona = personas.value.find((p) => p.rut === rut)
-  if (persona) {
-    personaEncontrada.value = persona
-  } else {
+  if (!persona) {
     rutNoEncontrado.value = rut ?? rawValue
+  } else if (registros.value.some((r) => r.rut === rut)) {
+    personaYaRegistrada.value = persona
+  } else {
+    personaEncontrada.value = persona
   }
 }
 
