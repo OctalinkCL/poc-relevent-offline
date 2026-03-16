@@ -5,10 +5,12 @@ import vue from "@vitejs/plugin-vue";
 import vueDevTools from "vite-plugin-vue-devtools";
 import vuetify from "vite-plugin-vuetify";
 import { VitePWA } from "vite-plugin-pwa";
+import basicSsl from "@vitejs/plugin-basic-ssl";
 
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [
+    basicSsl(),
     vue(),
     vuetify({ autoImport: true, styles: { configFile: "src/styles/settings.scss" } }),
     vueDevTools(),

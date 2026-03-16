@@ -1,7 +1,7 @@
 <template>
   <!-- KPI -->
-  <div class="d-flex justify-center align-center py-3 bg-grey-lighten-3 gap-4">
-    <v-chip color="deep-orange-darken-3" variant="flat" size="large">
+  <div class="d-flex justify-space-between px-4 align-center py-3 bg-grey-lighten-3 gap-4">
+    <v-chip color="deep-orange-darken-3" variant="flat" size="small">
       <strong>{{ registros.length }} ingresados</strong>
     </v-chip>
     <v-chip :color="online ? 'success' : 'error'" variant="tonal" size="small">
@@ -10,30 +10,21 @@
     </v-chip>
   </div>
 
-  <!-- Tabla -->
-  <v-table density="compact">
-    <thead>
-      <tr>
-        <th>Nombre</th>
-        <th>RUT</th>
-        <th>Hora</th>
-        <th>Kit</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr v-if="registros.length === 0">
-        <td colspan="4" class="text-center text-grey py-6">Sin registros aún</td>
-      </tr>
-      <tr v-for="r in registros" :key="r.id">
-        <td>{{ r.nombre }}</td>
-        <td>{{ r.rut }}</td>
-        <td>{{ formatHora(r.timestamp) }}</td>
-        <td>
-          <v-icon :color="r.kit ? 'success' : 'grey'" :icon="r.kit ? 'mdi-check-circle' : 'mdi-minus-circle'" />
-        </td>
-      </tr>
-    </tbody>
-  </v-table>
+  <v-list class="py-0">
+    <template v-for="r in registros" :key="r.id">
+      <v-list-item class="pt-2 pb-3">
+        <v-list-item-title>{{ r.nombre }}</v-list-item-title>
+        <v-list-item-subtitle>{{ r.rut }}</v-list-item-subtitle>
+        <template v-slot:append>
+          <div class="d-flex flex-column align-end">
+            <small class="text-high-emphasis">{{ formatHora(r.timestamp) }}</small>
+            <small class="text-high-emphasis opacity-60 text-uppercase">KIT: {{ r.kit ? 'SI' : 'NO' }}</small>
+          </div>
+        </template>
+      </v-list-item>
+      <v-divider />
+    </template>
+  </v-list>
 </template>
 
 <script setup>

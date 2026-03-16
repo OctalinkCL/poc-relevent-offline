@@ -1,6 +1,6 @@
 <template>
   <!-- Cámara QR permanente -->
-  <EscanerQR @scanned="onQrScanned" style="width: 100%; height: 45vh;" />
+  <EscanerQR @scanned="onQrScanned" style="width: 100%; height: 40vh;" />
 
   <!-- KPI -->
   <div class="d-flex justify-center align-center py-3 bg-grey-lighten-3">
@@ -12,24 +12,56 @@
   <!-- Panel de resultado -->
   <div class="pa-4" style="min-height: 200px;">
     <!-- Estado vacío -->
-    <div v-if="!personaEncontrada && !rutNoEncontrado" class="d-flex flex-column align-center justify-center" style="min-height: 160px;">
+    <div v-if="!personaEncontrada && !personaYaRegistrada && !rutNoEncontrado" class="d-flex flex-column align-center justify-center"
+      style="min-height: 160px;">
       <v-icon size="48" color="grey-lighten-1">mdi-qrcode-scan</v-icon>
       <p class="text-grey-lighten-1 mt-2">Escanea un QR para comenzar</p>
     </div>
 
+    <!-- Ya registrada -->
+    <v-alert v-else-if="personaYaRegistrada" type="warning" variant="tonal" prominent>
+      <div class="font-weight-bold">Ya registrada</div>
+      <div><strong>{{ personaYaRegistrada.nombre }}</strong> ({{ personaYaRegistrada.rut }}) ya tiene ingreso.</div>
+      <template #append>
+        <v-btn variant="text" icon="mdi-close" @click="personaYaRegistrada = null" />
+      </template>
+    </v-alert>
+
     <!-- Persona encontrada -->
     <div v-else-if="personaEncontrada">
-      <p class="text-subtitle-2 text-grey mb-1">Registrar ingreso</p>
-      <p class="text-h6 font-weight-bold">{{ personaEncontrada.nombre }}</p>
-      <p class="text-body-2 text-grey mb-4">RUT: {{ personaEncontrada.rut }}</p>
-      <div class="d-flex gap-3">
-        <v-btn color="primary" variant="elevated" :loading="loading" @click="registrar(true)" block>
-          Con kit
-        </v-btn>
-        <v-btn color="secondary" variant="elevated" :loading="loading" @click="registrar(false)" block>
-          Sin kit
-        </v-btn>
-      </div>
+
+      <v-card color="success" variant="tonal" class="py-2">
+        <v-list-item>
+          <template v-slot:prepend>
+            <v-avatar color="success">
+              <v-icon color="white">mdi-check</v-icon>
+            </v-avatar>
+          </template>
+
+          <v-list-item-title class="font-weight-bold text-title-large">
+            {{ personaEncontrada.nombre }}
+          </v-list-item-title>
+          <v-list-item-subtitle class="text-title-medium">{{ personaEncontrada.rut }}</v-list-item-subtitle>
+          <template v-slot:append>
+            <v-btn variant="text" icon="mdi-close" @click="personaEncontrada = null" />
+          </template>
+        </v-list-item>
+      </v-card>
+
+      <v-container>
+        <v-row>
+          <v-col cols="6">
+            <v-btn color="error" variant="elevated" size="x-large" :loading="loading" @click="registrar(false)" block>
+              SIN KIT
+            </v-btn>
+          </v-col>
+          <v-col cols="6">
+            <v-btn color="primary" variant="elevated" size="x-large" :loading="loading" @click="registrar(true)" block>
+              CON KIT
+            </v-btn>
+          </v-col>
+        </v-row>
+      </v-container>
     </div>
 
     <!-- No encontrado -->
@@ -52,6 +84,7 @@ import EscanerQR from '@/components/EscanerQR.vue'
 const personas = ref([])
 const registros = ref([])
 const personaEncontrada = ref(null)
+const personaYaRegistrada = ref(null)
 const rutNoEncontrado = ref(null)
 
 const { loading, registrar: _registrar } = useRegistro()
@@ -68,6 +101,7 @@ onMounted(async () => {
 
 function onQrScanned(rawValue) {
   personaEncontrada.value = null
+  personaYaRegistrada.value = null
   rutNoEncontrado.value = null
   let rut = null
   try {
@@ -76,10 +110,12 @@ function onQrScanned(rawValue) {
     rut = rawValue
   }
   const persona = personas.value.find((p) => p.rut === rut)
-  if (persona) {
-    personaEncontrada.value = persona
-  } else {
+  if (!persona) {
     rutNoEncontrado.value = rut ?? rawValue
+  } else if (registros.value.some((r) => r.rut === rut)) {
+    personaYaRegistrada.value = persona
+  } else {
+    personaEncontrada.value = persona
   }
 }
 

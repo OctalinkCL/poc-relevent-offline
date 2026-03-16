@@ -1,16 +1,12 @@
 <template>
-  <v-btn
-    :loading="estado === 'cargando'"
-    :color="colorBtn"
-    :disabled="estado === 'cargando'"
-    @click="inicializar"
-  >
-    Inicializar BD
-  </v-btn>
-
-  <v-alert v-if="mensaje" :type="tipoAlerta" class="mt-3">
+  <v-alert v-if="mensaje" :type="tipoAlerta" class="mb-3" density="compact" variant="tonal">
     {{ mensaje }}
   </v-alert>
+
+  <v-btn :loading="estado === 'cargando'" color="primary" :disabled="estado === 'cargando' || estado === 'exito'"
+    @click="inicializar" block size="large">
+    Cargar Lista de Personas
+  </v-btn>
 </template>
 
 <script setup>
@@ -21,11 +17,6 @@ import personasEjemplo from "@/data/personas-ejemplo.json";
 const estado = ref("idle"); // idle | cargando | exito | error
 const mensaje = ref("");
 
-const colorBtn = computed(() => {
-  if (estado.value === "exito") return "success";
-  if (estado.value === "error") return "error";
-  return "primary";
-});
 
 const tipoAlerta = computed(() => {
   return estado.value === "exito" ? "success" : "error";
@@ -40,6 +31,7 @@ onMounted(async () => {
 });
 
 async function inicializar() {
+  if (!confirm("¿Cargar personas de ejemplo en la base de datos?")) return;
   estado.value = "cargando";
   mensaje.value = "";
   try {

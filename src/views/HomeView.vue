@@ -1,8 +1,14 @@
 <template>
   <v-app-bar density="compact" color="deep-orange-darken-3" flat>
     <v-tabs v-model="tab" fixed-tabs class="w-100" slider-color="black">
-      <v-tab value="pendientes">Pendientes ({{ pendientes.length }})</v-tab>
-      <v-tab value="ingresados">Ingresados ({{ ingresados.length }})</v-tab>
+      <v-tab value="pendientes">
+        <span class="mr-2 font-weight-bold">Ingresar</span>
+        <v-chip size="small" color="white" text-color="black">{{ pendientes.length }}</v-chip>
+      </v-tab>
+      <v-tab value="ingresados">
+        <span class="mr-2 font-weight-bold">Ingresados</span>
+        <v-chip size="small" color="white" text-color="black">{{ ingresados.length }}</v-chip>
+      </v-tab>
     </v-tabs>
   </v-app-bar>
 

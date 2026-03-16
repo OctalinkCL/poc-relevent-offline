@@ -1,5 +1,6 @@
 <template>
-  <v-dialog :model-value="persona !== null || rutNoEncontrado !== null" max-width="400" @update:model-value="!$event && emit('close')">
+  <v-dialog :model-value="persona !== null || rutNoEncontrado !== null" max-width="400"
+    @update:model-value="!$event && emit('close')">
     <v-card v-if="rutNoEncontrado">
       <v-card-title class="d-flex justify-space-between align-center">
         Persona no encontrada
@@ -10,17 +11,27 @@
       </v-card-text>
     </v-card>
     <v-card v-else-if="persona">
-      <v-card-title class="d-flex justify-space-between align-center">
-        Registrar ingreso
+      <v-card-title class="d-flex justify-space-between align-center text-title-medium">
+        Registrar Ingreso
         <v-btn icon="mdi-close" variant="text" @click="emit('close')" />
       </v-card-title>
-      <v-card-text>
-        <div><strong>Nombre:</strong> {{ persona.nombre }}</div>
-        <div><strong>RUT:</strong> {{ persona.rut }}</div>
-      </v-card-text>
-      <v-card-actions class="justify-center gap-2 pb-4">
-        <v-btn color="primary" variant="elevated" :loading="loading" @click="registrar(true)">Con kit</v-btn>
-        <v-btn color="secondary" variant="elevated" :loading="loading" @click="registrar(false)">Sin kit</v-btn>
+      <v-list-item>
+        <v-list-item-title class="font-weight-bold text-title-large">
+          {{ persona.nombre }}
+        </v-list-item-title>
+        <v-list-item-subtitle class="text-headline-small">{{ persona.rut }}</v-list-item-subtitle>
+      </v-list-item>
+      <v-card-actions class="pa-4">
+        <v-row>
+          <v-col cols="6">
+            <v-btn color="error" variant="elevated" :loading="loading" @click="registrar(false)" size="large" block>Sin
+              kit</v-btn>
+          </v-col>
+          <v-col cols="6">
+            <v-btn color="primary" variant="elevated" :loading="loading" @click="registrar(true)" size="large" block>Con
+              kit</v-btn>
+          </v-col>
+        </v-row>
       </v-card-actions>
     </v-card>
   </v-dialog>
