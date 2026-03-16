@@ -1,17 +1,24 @@
 <template>
-  <h1>Admin</h1>
-  <InicializarBD />
+  <v-container>
+    <h1 class="text-headline-small font-weight-bold">Admin</h1>
 
-  <v-divider class="my-4" />
+    <section>
+      <h3 class="text-title-medium font-weight-semibold">Control de Base de Datos Inicial</h3>
+      <InicializarBD />
+      <v-btn color="error" class="mt-3" @click="resetearBD" size="large" block>
+        Eliminar TODOS los registros
+      </v-btn>
+    </section>
 
-  <div class="d-flex gap-3">
-    <DescargarCSV />
-    <v-btn color="error" prepend-icon="mdi-delete" @click="resetearBD">
-      Resetear BD
-    </v-btn>
-  </div>
+    <v-divider class="my-4" />
 
-  <p class="text-caption text-grey text-center mt-6">v{{ VERSION }}</p>
+    <section>
+      <h3 class="text-title-medium font-weight-semibold">Descargar datos</h3>
+      <DescargarCSV />
+    </section>
+
+    <p class="text-caption text-grey text-center mt-6">v{{ VERSION }}</p>
+  </v-container>
 </template>
 
 <script setup>

@@ -1,5 +1,5 @@
 <template>
-  <v-btn color="success" prepend-icon="mdi-download" @click="descargarCSV">
+  <v-btn color="success" prepend-icon="mdi-download" @click="descargarCSV" block size="large">
     Descargar CSV
   </v-btn>
 </template>
