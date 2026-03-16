@@ -1,7 +1,7 @@
 <template>
   <!-- KPI -->
-  <div class="d-flex justify-center align-center py-3 bg-grey-lighten-3 gap-4">
-    <v-chip color="deep-orange-darken-3" variant="flat" size="large">
+  <div class="d-flex justify-space-between px-4 align-center py-3 bg-grey-lighten-3 gap-4">
+    <v-chip color="deep-orange-darken-3" variant="flat" size="small">
       <strong>{{ registros.length }} ingresados</strong>
     </v-chip>
     <v-chip :color="online ? 'success' : 'error'" variant="tonal" size="small">
@@ -10,16 +10,16 @@
     </v-chip>
   </div>
 
-  <v-list>
+  <v-list class="py-0">
     <template v-for="r in registros" :key="r.id">
-      <v-list-item>
+      <v-list-item class="pt-2 pb-3">
         <v-list-item-title>{{ r.nombre }}</v-list-item-title>
         <v-list-item-subtitle>{{ r.rut }}</v-list-item-subtitle>
         <template v-slot:append>
-          <v-list-item-action class="flex-column align-end">
+          <div class="d-flex flex-column align-end">
             <small class="text-high-emphasis">{{ formatHora(r.timestamp) }}</small>
             <small class="text-high-emphasis opacity-60 text-uppercase">KIT: {{ r.kit ? 'SI' : 'NO' }}</small>
-          </v-list-item-action>
+          </div>
         </template>
       </v-list-item>
       <v-divider />
