@@ -6,8 +6,13 @@
           clearable hide-details density="compact" variant="outlined" flat autocomplete="off" />
       </div>
       <v-divider />
-      <v-data-table :headers="headers" :items="items" :items-per-page="500" :search="busqueda" style="cursor: pointer"
-        @click:row="(_, { item }) => emit('select', item)" hide-default-footer />
+      <v-data-table :headers="headers" :items="items" :items-per-page="500" :search="busqueda"
+        :hide-default-header="true" hide-default-footer style="cursor: pointer"
+        @click:row="(_, { item }) => emit('select', item)">
+        <template v-slot:[`item.nombre`]="{ item }">
+          <v-list-item :title="item.nombre" :subtitle="item.rut" lines="two" class="px-0" />
+        </template>
+      </v-data-table>
     </v-card>
   </v-container>
 </template>
@@ -26,8 +31,5 @@ const busqueda = ref('')
 
 const emit = defineEmits(['select'])
 
-const headers = [
-  { title: 'Nombre', key: 'nombre' },
-  { title: 'RUT', key: 'rut' },
-]
+const headers = [{ title: 'Nombre', key: 'nombre' }]
 </script>
