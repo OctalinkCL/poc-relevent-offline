@@ -2,7 +2,7 @@
   <v-app-bar density="compact" color="deep-orange-darken-3" flat>
     <v-tabs v-model="tab" fixed-tabs class="w-100" slider-color="black">
       <v-tab value="pendientes">
-        <span class="mr-2 font-weight-bold">Lista</span>
+        <span class="mr-2 font-weight-bold">Ingresar</span>
         <v-chip size="small" color="white" text-color="black">{{ pendientes.length }}</v-chip>
       </v-tab>
       <v-tab value="ingresados">

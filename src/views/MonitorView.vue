@@ -10,30 +10,21 @@
     </v-chip>
   </div>
 
-  <!-- Tabla -->
-  <v-table density="compact">
-    <thead>
-      <tr>
-        <th>Nombre</th>
-        <th>RUT</th>
-        <th>Hora</th>
-        <th>Kit</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr v-if="registros.length === 0">
-        <td colspan="4" class="text-center text-grey py-6">Sin registros aún</td>
-      </tr>
-      <tr v-for="r in registros" :key="r.id">
-        <td>{{ r.nombre }}</td>
-        <td>{{ r.rut }}</td>
-        <td>{{ formatHora(r.timestamp) }}</td>
-        <td>
-          <v-icon :color="r.kit ? 'success' : 'grey'" :icon="r.kit ? 'mdi-check-circle' : 'mdi-minus-circle'" />
-        </td>
-      </tr>
-    </tbody>
-  </v-table>
+  <v-list>
+    <template v-for="r in registros" :key="r.id">
+      <v-list-item>
+        <v-list-item-title>{{ r.nombre }}</v-list-item-title>
+        <v-list-item-subtitle>{{ r.rut }}</v-list-item-subtitle>
+        <template v-slot:append>
+          <v-list-item-action class="flex-column align-end">
+            <small class="text-high-emphasis">{{ formatHora(r.timestamp) }}</small>
+            <small class="text-high-emphasis opacity-60 text-uppercase">KIT: {{ r.kit ? 'SI' : 'NO' }}</small>
+          </v-list-item-action>
+        </template>
+      </v-list-item>
+      <v-divider />
+    </template>
+  </v-list>
 </template>
 
 <script setup>
