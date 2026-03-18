@@ -1,1002 +1,1170 @@
 [
   {
-    "rut": "10023451-7",
-    "nombre": "Carlos González Rodríguez"
+    "rut": "28281216-9",
+    "nombre": "Ana Laura De la Concha Rivera"
   },
   {
-    "rut": "10045678-3",
-    "nombre": "María Pérez Soto"
+    "rut": "8016726-1",
+    "nombre": "Fernando Daniel Orellana Reddersen"
   },
   {
-    "rut": "10067890-1",
-    "nombre": "Luis Fernández Castro"
+    "rut": "8858207-1",
+    "nombre": "Jorge Antonio Toledo Arroyo"
   },
   {
-    "rut": "10089234-5",
-    "nombre": "Ana Silva Vargas"
+    "rut": "9204899-3",
+    "nombre": "Francisco Javier Leon Martinez"
   },
   {
-    "rut": "10112345-9",
-    "nombre": "Francisco Muñoz Rojas"
+    "rut": "9231239-9",
+    "nombre": "Sergio Eduardo Ramirez Pardo"
   },
   {
-    "rut": "10134567-2",
-    "nombre": "Paula Martínez García"
+    "rut": "9251079-4",
+    "nombre": "Maria Carolina Ojeda undurraga"
   },
   {
-    "rut": "10156789-6",
-    "nombre": "José Reyes Díaz"
+    "rut": "9313698-5",
+    "nombre": "José Antonio González Catalán"
   },
   {
-    "rut": "10178901-4",
-    "nombre": "Sandra Torres Herrera"
+    "rut": "9337705-2",
+    "nombre": "Carlos Rafael Rodriguez Leal"
   },
   {
-    "rut": "10201234-8",
-    "nombre": "Pedro Flores Espinoza"
+    "rut": "9500852-6",
+    "nombre": "Sergio Andres Munoz Silva"
   },
   {
-    "rut": "10223456-K",
-    "nombre": "Claudia Morales Campos"
+    "rut": "9531322-1",
+    "nombre": "Claudio Enry Acevedo"
   },
   {
-    "rut": "10245678-1",
-    "nombre": "Andrés Vásquez Guzmán"
+    "rut": "9724331-K",
+    "nombre": "Sergio Enrique Llanos Leiva"
   },
   {
-    "rut": "10267890-5",
-    "nombre": "Carolina Ortiz Navarro"
+    "rut": "9758492-3",
+    "nombre": "Claudio Eusebio Dominguez Parra"
   },
   {
-    "rut": "10289012-3",
-    "nombre": "Ricardo Núñez Fuentes"
+    "rut": "9826077-3",
+    "nombre": "Jorge Ernesto Loyola Valderrama"
   },
   {
-    "rut": "10312345-7",
-    "nombre": "Verónica Miranda Pizarro"
+    "rut": "9884004-4",
+    "nombre": "Marcelino Perez Aravena"
   },
   {
-    "rut": "10334567-0",
-    "nombre": "Roberto Valenzuela Aguilera"
+    "rut": "9955961-6",
+    "nombre": "Cesar Segundo Coloma Henriquez"
   },
   {
-    "rut": "10356789-4",
-    "nombre": "Patricia Ríos Cortés"
+    "rut": "10037232-0",
+    "nombre": "Juan Fernando Sobarzo Mendoza"
   },
   {
-    "rut": "10378901-2",
-    "nombre": "Pablo Mendoza Sandoval"
+    "rut": "10070990-2",
+    "nombre": "Luis Matamala Garces"
   },
   {
-    "rut": "10401234-6",
-    "nombre": "Isabel Vega Jiménez"
+    "rut": "10324381-5",
+    "nombre": "Marco Antonio Gonzalez urra"
   },
   {
-    "rut": "10423456-9",
-    "nombre": "Rodrigo Hidalgo Medina"
+    "rut": "10452951-8",
+    "nombre": "Luis Benito Espinoza Quinchavil"
   },
   {
-    "rut": "10445678-K",
-    "nombre": "Carmen Ramos Carrasco"
+    "rut": "10539000-9",
+    "nombre": "Saul Isaac Portino Leal"
   },
   {
-    "rut": "10467890-8",
-    "nombre": "Diego Molina Araya"
+    "rut": "10562836-6",
+    "nombre": "Luis Antonio Sanhueza Rubio"
   },
   {
-    "rut": "10489012-1",
-    "nombre": "Rosa Bravo Ojeda"
+    "rut": "10620841-7",
+    "nombre": "Jorge Ivan Toledo Oses"
   },
   {
-    "rut": "10512345-5",
-    "nombre": "Felipe Cabrera Salinas"
+    "rut": "10679664-5",
+    "nombre": "Jeannette Salas Araneda"
   },
   {
-    "rut": "10534567-9",
-    "nombre": "Elena Tapia Ruiz"
+    "rut": "10718424-4",
+    "nombre": "Roman Mendoza Jorquera"
   },
   {
-    "rut": "10556789-3",
-    "nombre": "Sebastián Pino Cárdenas"
+    "rut": "10727575-4",
+    "nombre": "Hernan Dagoberto Cabrera Carrillo"
   },
   {
-    "rut": "10578901-7",
-    "nombre": "Laura Meza Vera"
+    "rut": "10868870-K",
+    "nombre": "Fabian Alejandro Nova Neira"
   },
   {
-    "rut": "10601234-0",
-    "nombre": "Ignacio Palma Sepúlveda"
+    "rut": "10896898-2",
+    "nombre": "Francisco David Araya Alvarez"
   },
   {
-    "rut": "10623456-4",
-    "nombre": "Valentina Benítez Gallardo"
+    "rut": "10917500-5",
+    "nombre": "Victor Manuel Silva Saez"
   },
   {
-    "rut": "10645678-8",
-    "nombre": "Nicolás Acosta Zamora"
+    "rut": "10949813-0",
+    "nombre": "Rosario Rigoberto Vinet Vinet"
   },
   {
-    "rut": "10667890-2",
-    "nombre": "Sofía León Lara"
+    "rut": "10995446-2",
+    "nombre": "Claudio Mauricio Munoz Pulido"
   },
   {
-    "rut": "10689012-6",
-    "nombre": "Alejandro Ibáñez Henríquez"
+    "rut": "11183250-1",
+    "nombre": "Mario Jaime Opazo Villarroel"
   },
   {
-    "rut": "10712345-K",
-    "nombre": "Camila Moreno Rivas"
+    "rut": "11353731-0",
+    "nombre": "Sergio Hernan Mella Carrasco"
   },
   {
-    "rut": "10734567-3",
-    "nombre": "Gonzalo Paredes Alvarado"
+    "rut": "11570251-3",
+    "nombre": "Mario Esteban Reyes Jara"
   },
   {
-    "rut": "10756789-7",
-    "nombre": "Daniela Marín Figueroa"
+    "rut": "11679268-0",
+    "nombre": "Marcelo Manuel Rodriguez Quiero"
   },
   {
-    "rut": "10778901-0",
-    "nombre": "Eduardo Navarrete Cáceres"
+    "rut": "11682740-9",
+    "nombre": "Juan Carlos Retamal Sepulveda"
   },
   {
-    "rut": "10801234-4",
-    "nombre": "Francisca Astudillo Peña"
+    "rut": "11683436-7",
+    "nombre": "Luis Segundo Hernandez Cruz"
   },
   {
-    "rut": "10823456-8",
-    "nombre": "Mauricio Arias Olave"
+    "rut": "11683561-4",
+    "nombre": "Carlos Roberto Aguayo Lozano"
   },
   {
-    "rut": "10845678-2",
-    "nombre": "Javiera Troncoso Villalobos"
+    "rut": "11684722-1",
+    "nombre": "Samuel Fernando Muñoz Garces"
   },
   {
-    "rut": "10867890-6",
-    "nombre": "Marcelo Escobar Riffo"
+    "rut": "11897054-3",
+    "nombre": "Carlos Luciano Chavarria Venegas"
   },
   {
-    "rut": "10889012-9",
-    "nombre": "Catalina Quezada Cortez"
+    "rut": "11897614-2",
+    "nombre": "Raul Alejandro Lopez ulloa"
   },
   {
-    "rut": "10912345-3",
-    "nombre": "Sergio Olivares Mardones"
+    "rut": "11913018-2",
+    "nombre": "Maria Bernardita Pavez Zapata"
   },
   {
-    "rut": "10934567-7",
-    "nombre": "Gabriela Contreras Molina"
+    "rut": "12076173-0",
+    "nombre": "Ivan Alfonso Avello Salazar"
   },
   {
-    "rut": "10956789-1",
-    "nombre": "Daniel Araya Bravo"
+    "rut": "12156177-8",
+    "nombre": "Christian Javier Ulloa Rosales"
   },
   {
-    "rut": "10978901-5",
-    "nombre": "Natalia Ojeda Palma"
+    "rut": "12305790-2",
+    "nombre": "Juan Erasmo Henriquez Cuevas"
   },
   {
-    "rut": "11001234-9",
-    "nombre": "Matías Sandoval Vega"
+    "rut": "12381454-1",
+    "nombre": "Cecilia Andrea Ponce Elgueta"
   },
   {
-    "rut": "11023456-K",
-    "nombre": "Bárbara Guzmán Ortiz"
+    "rut": "12529800-1",
+    "nombre": "Luis Esteban Garces Vira"
   },
   {
-    "rut": "11045678-6",
-    "nombre": "Tomás Fuentes Miranda"
+    "rut": "12531684-0",
+    "nombre": "Wilson Adan Contreras Garrido"
   },
   {
-    "rut": "11067890-0",
-    "nombre": "Marcela Pizarro Valenzuela"
+    "rut": "12532402-9",
+    "nombre": "Henry Exequiel Soto Hidalgo"
   },
   {
-    "rut": "11089012-4",
-    "nombre": "Benjamín Aguilera Ríos"
+    "rut": "12698727-7",
+    "nombre": "Rodrigo Esteban Bustos San Cristobal"
   },
   {
-    "rut": "11112345-8",
-    "nombre": "Lorena Cortés Mendoza"
+    "rut": "12702153-8",
+    "nombre": "Ximena Andrea Ormazabal Flores"
   },
   {
-    "rut": "11134567-2",
-    "nombre": "Javier Díaz Torres"
+    "rut": "12702557-6",
+    "nombre": "Cristian Alberto Araneda Acuna"
   },
   {
-    "rut": "11156789-6",
-    "nombre": "Paola Herrera Flores"
+    "rut": "12702692-0",
+    "nombre": "Eduardo Alberto Perez Munoz"
   },
   {
-    "rut": "11178901-9",
-    "nombre": "Camilo Espinoza Morales"
+    "rut": "12702929-6",
+    "nombre": "Mauricio Enrique Parra Troncoso"
   },
   {
-    "rut": "11201234-3",
-    "nombre": "Susana Campos Vásquez"
+    "rut": "12703913-5",
+    "nombre": "Juan Alexis Villa Sanchez"
   },
   {
-    "rut": "11223456-7",
-    "nombre": "Álvaro Castro Silva"
+    "rut": "12751834-3",
+    "nombre": "Rodrigo Armando Oyarzun Trivinos"
   },
   {
-    "rut": "11245678-1",
-    "nombre": "Alejandra Vargas Muñoz"
+    "rut": "12924807-6",
+    "nombre": "Orlando Ivan Reyes Pena"
   },
   {
-    "rut": "11267890-5",
-    "nombre": "Gabriel Rojas Martínez"
+    "rut": "13108294-0",
+    "nombre": "Carlos Cristian Jara Pereira"
   },
   {
-    "rut": "11289012-K",
-    "nombre": "Mónica García Reyes"
+    "rut": "13108764-0",
+    "nombre": "Alexi Eleodoro Moena Estrada"
   },
   {
-    "rut": "11312345-2",
-    "nombre": "Patricio Soto Fernández"
+    "rut": "13133554-7",
+    "nombre": "Claudia Andrea Grandon Baeza"
   },
   {
-    "rut": "11334567-6",
-    "nombre": "Carla López González"
+    "rut": "13188443-5",
+    "nombre": "Ruben Eduardo Escobar Gonzalez"
   },
   {
-    "rut": "11356789-0",
-    "nombre": "Hugo Rodríguez Pérez"
+    "rut": "13312574-4",
+    "nombre": "Victor Manuel Palma Palma"
   },
   {
-    "rut": "11378901-4",
-    "nombre": "Fernanda Navarro Núñez"
+    "rut": "13323909-K",
+    "nombre": "Noelia Gallardo Soto"
   },
   {
-    "rut": "11401234-8",
-    "nombre": "Víctor Medina Ramos"
+    "rut": "13447360-6",
+    "nombre": "Amalia Trinidad Guardia Jauregui"
   },
   {
-    "rut": "11423456-2",
-    "nombre": "Viviana Carrasco Molina"
+    "rut": "13509659-8",
+    "nombre": "Angelo Marcelo Briones Delgado"
   },
   {
-    "rut": "11445678-6",
-    "nombre": "Claudio Araya Tapia"
+    "rut": "13512156-8",
+    "nombre": "Alejandro Enrique Molina Saez"
   },
   {
-    "rut": "11467890-9",
-    "nombre": "Fabiola Ruiz Pino"
+    "rut": "13512244-0",
+    "nombre": "Oscar Enrique Bustos Martinez"
   },
   {
-    "rut": "11489012-3",
-    "nombre": "Alberto Cárdenas Meza"
+    "rut": "13513948-3",
+    "nombre": "Manuel Alejandro Molina Cuervos"
   },
   {
-    "rut": "11512345-7",
-    "nombre": "Roxana Vera Palma"
+    "rut": "13610826-3",
+    "nombre": "Freddy Alejandro Contreras Varas"
   },
   {
-    "rut": "11534567-1",
-    "nombre": "Gustavo Sepúlveda Benítez"
+    "rut": "13623649-0",
+    "nombre": "Luis Rafael Muñoz Pedrero"
   },
   {
-    "rut": "11556789-5",
-    "nombre": "Cecilia Gallardo Acosta"
+    "rut": "13726862-0",
+    "nombre": "Alejandro Antonio Alvial Carrasco"
   },
   {
-    "rut": "11578901-9",
-    "nombre": "Ernesto Zamora León"
+    "rut": "13726911-2",
+    "nombre": "Richard Alejandro Alvarez Alvarez"
   },
   {
-    "rut": "11601234-K",
-    "nombre": "Pilar Lara Ibáñez"
+    "rut": "13726917-1",
+    "nombre": "Patricio Eugenio Poblete Saez"
   },
   {
-    "rut": "11623456-7",
-    "nombre": "Enrique Henríquez Moreno"
+    "rut": "13727113-3",
+    "nombre": "Manuel Arturo Vasquez Beltran"
   },
   {
-    "rut": "11645678-1",
-    "nombre": "Beatriz Rivas Paredes"
+    "rut": "13728389-1",
+    "nombre": "Johan Alejandro Santibanez Monsalve"
   },
   {
-    "rut": "11667890-5",
-    "nombre": "Ramón Alvarado Marín"
+    "rut": "13954246-0",
+    "nombre": "Danilo Gonzalo Bizama Sanhueza"
   },
   {
-    "rut": "11689012-9",
-    "nombre": "Constanza Figueroa Navarrete"
+    "rut": "13958267-5",
+    "nombre": "Jonatan Licancura Navarrete"
   },
   {
-    "rut": "11712345-3",
-    "nombre": "Arturo Cáceres Astudillo"
+    "rut": "14054579-1",
+    "nombre": "Daniel Jose Reyes Lopez"
   },
   {
-    "rut": "11734567-7",
-    "nombre": "Renata Peña Arias"
+    "rut": "14208495-3",
+    "nombre": "MAURICIO ALEJANDRO FICA-SAN MARINO TOLEDO"
   },
   {
-    "rut": "11756789-1",
-    "nombre": "Jaime Olave Troncoso"
+    "rut": "14212407-6",
+    "nombre": "Elias Anibal Ordenes Gonzalez"
   },
   {
-    "rut": "11778901-5",
-    "nombre": "Isidora Villalobos Escobar"
+    "rut": "14213239-7",
+    "nombre": "Cristian Guillermo Araneda Ulloa"
   },
   {
-    "rut": "11801234-9",
-    "nombre": "Cristóbal Riffo Quezada"
+    "rut": "14213300-8",
+    "nombre": "Carlos Patricio Carrasco Soto"
   },
   {
-    "rut": "11823456-K",
-    "nombre": "Josefa Cortez Olivares"
+    "rut": "14213671-6",
+    "nombre": "Juan Abrham Novoa Rivera"
   },
   {
-    "rut": "11845678-6",
-    "nombre": "Omar Mardones Contreras"
+    "rut": "14213677-5",
+    "nombre": "Matilde Andrea Macarena Jara Sandoval"
   },
   {
-    "rut": "11867890-0",
-    "nombre": "Rocío Molina Araya"
+    "rut": "14213703-8",
+    "nombre": "Paulo Elias Morales Martinez"
   },
   {
-    "rut": "11889012-4",
-    "nombre": "Iván Bravo Cabrera"
+    "rut": "14214576-6",
+    "nombre": "Hector Patricio Saez Vergara"
   },
   {
-    "rut": "11912345-8",
-    "nombre": "Pamela Salinas Tapia"
+    "rut": "14214892-7",
+    "nombre": "Cesar Antonio Araneda Gatica"
   },
   {
-    "rut": "11934567-2",
-    "nombre": "Nelson Pino Cárdenas"
+    "rut": "14243220-K",
+    "nombre": "Hector Emilio Escares Barrientos"
   },
   {
-    "rut": "11956789-6",
-    "nombre": "Soledad Meza Vera"
+    "rut": "14271352-7",
+    "nombre": "Juan Pablo Quintana Bravo"
   },
   {
-    "rut": "11978901-9",
-    "nombre": "Marco Palma Sepúlveda"
+    "rut": "14272296-8",
+    "nombre": "Maria Teresa Henriquez Lagos"
   },
   {
-    "rut": "12001234-3",
-    "nombre": "Teresa Benítez Gallardo"
+    "rut": "14444919-3",
+    "nombre": "Cristian Osvaldo Pineda Aguilera"
   },
   {
-    "rut": "12023456-7",
-    "nombre": "Óscar Acosta Zamora"
+    "rut": "14456491-K",
+    "nombre": "Cristian Alejandro Cruz Garcia"
   },
   {
-    "rut": "12045678-1",
-    "nombre": "Margarita León Lara"
+    "rut": "15098702-4",
+    "nombre": "Francesca Valentina Falcone Aste"
   },
   {
-    "rut": "12067890-5",
-    "nombre": "Héctor Ibáñez Henríquez"
+    "rut": "15173937-7",
+    "nombre": "Ruth Andrea Ibanez Rojas"
   },
   {
-    "rut": "12089012-9",
-    "nombre": "Gloria Moreno Rivas"
+    "rut": "15175241-1",
+    "nombre": "OSCAR  FABIAN VILLEGAS AGUILERA"
   },
   {
-    "rut": "12112345-K",
-    "nombre": "Fernando Paredes Alvarado"
+    "rut": "15175460-0",
+    "nombre": "Juan Teobaldo Fernandez Fuentes"
   },
   {
-    "rut": "12134567-7",
-    "nombre": "Luisa Marín Figueroa"
+    "rut": "15186902-5",
+    "nombre": "Daniel Americo Dominguez Herrera"
   },
   {
-    "rut": "12156789-1",
-    "nombre": "Jorge Navarrete Cáceres"
+    "rut": "15188280-3",
+    "nombre": "Juan Eduardo Carrillo Aravena"
   },
   {
-    "rut": "12178901-5",
-    "nombre": "Alicia Astudillo Peña"
+    "rut": "15188592-6",
+    "nombre": "Carlos Andrés Yepsen Henríquez"
   },
   {
-    "rut": "12201234-9",
-    "nombre": "Antonio Arias Olave"
+    "rut": "15188728-7",
+    "nombre": "Fabiola Fernanda Jacobsen Pereira"
   },
   {
-    "rut": "12223456-3",
-    "nombre": "Yasna Troncoso Villalobos"
+    "rut": "15189031-8",
+    "nombre": "Alfonso Alejandro Garrido Cifuentes"
   },
   {
-    "rut": "12245678-7",
-    "nombre": "Esteban Escobar Riffo"
+    "rut": "15189852-1",
+    "nombre": "Daniel Alejandro Ortiz Parra"
   },
   {
-    "rut": "12267890-1",
-    "nombre": "Karina Quezada Cortez"
+    "rut": "15189875-0",
+    "nombre": "Luis Alejandro Galvez Gonzalez"
   },
   {
-    "rut": "12289012-5",
-    "nombre": "Raúl Olivares Mardones"
+    "rut": "15191955-3",
+    "nombre": "Marcos Ricardo Otarola Sanzana"
   },
   {
-    "rut": "12312345-9",
-    "nombre": "Ximena Contreras Molina"
+    "rut": "15192406-9",
+    "nombre": "Manuel Alejandro Saez Aravena"
   },
   {
-    "rut": "12334567-K",
-    "nombre": "Cristián Araya Bravo"
+    "rut": "15193617-2",
+    "nombre": "Marco ulises utreras Gomez"
   },
   {
-    "rut": "12356789-7",
-    "nombre": "Angélica Ojeda Palma"
+    "rut": "15202255-7",
+    "nombre": "David Orlando Chavez Acevedo"
   },
   {
-    "rut": "12378901-1",
-    "nombre": "Patricio Sandoval Vega"
+    "rut": "15321864-1",
+    "nombre": "Pablo Andres Castillo Gacitua"
   },
   {
-    "rut": "12401234-5",
-    "nombre": "Miriam Guzmán Ortiz"
+    "rut": "15388908-2",
+    "nombre": "Sebastian Eduardo Manzano Reyes"
   },
   {
-    "rut": "12423456-9",
-    "nombre": "Rodrigo Fuentes Miranda"
+    "rut": "15424779-3",
+    "nombre": "Juan Gabriel Fritz Burgos"
   },
   {
-    "rut": "12445678-3",
-    "nombre": "Tatiana Pizarro Valenzuela"
+    "rut": "15518535-K",
+    "nombre": "Francisco Esteban Gutierrez Fica"
   },
   {
-    "rut": "12467890-7",
-    "nombre": "Mauricio Aguilera Ríos"
+    "rut": "15529047-1",
+    "nombre": "José Luis Araneda Acuña"
   },
   {
-    "rut": "12489012-1",
-    "nombre": "Liliana Cortés Mendoza"
+    "rut": "15529404-3",
+    "nombre": "Gustavo Andres Paredes Retamal"
   },
   {
-    "rut": "12512345-5",
-    "nombre": "Eduardo Díaz Torres"
+    "rut": "15529581-3",
+    "nombre": "Diego Andres Suazo Osorio"
   },
   {
-    "rut": "12534567-9",
-    "nombre": "Verena Herrera Flores"
+    "rut": "15530028-0",
+    "nombre": "Eduardo Andres Mardones Cuevas"
   },
   {
-    "rut": "12556789-K",
-    "nombre": "Carlos Espinoza Morales"
+    "rut": "15601980-1",
+    "nombre": "Vanessa Johana Flores Leiva"
   },
   {
-    "rut": "12578901-7",
-    "nombre": "Andrea Campos Vásquez"
+    "rut": "15616655-3",
+    "nombre": "Exequiel Enrique Espinoza Fuentealba"
   },
   {
-    "rut": "12601234-1",
-    "nombre": "Leonardo Castro Silva"
+    "rut": "15723305-K",
+    "nombre": "Sierra Vivanco Gabriel Felix"
   },
   {
-    "rut": "12623456-5",
-    "nombre": "Rebeca Vargas Muñoz"
+    "rut": "15755950-8",
+    "nombre": "Cesar Alexis Flores Flores"
   },
   {
-    "rut": "12645678-9",
-    "nombre": "Marcelo Rojas Martínez"
+    "rut": "15756204-5",
+    "nombre": "Marcos Antonio Perez Aravena"
   },
   {
-    "rut": "12667890-3",
-    "nombre": "Nicole García Reyes"
+    "rut": "15854849-6",
+    "nombre": "Cristian Alejandro Rodriguez Garcia"
   },
   {
-    "rut": "12689012-7",
-    "nombre": "Wladimir Soto Fernández"
+    "rut": "15954543-1",
+    "nombre": "Fernando Andres Paredes Fernandez"
   },
   {
-    "rut": "12712345-1",
-    "nombre": "Paz López González"
+    "rut": "15954960-7",
+    "nombre": "David Esteban Guevara Manriquez"
   },
   {
-    "rut": "12734567-5",
-    "nombre": "Claudio Rodríguez Pérez"
+    "rut": "15955407-4",
+    "nombre": "Mauricio Humberto Matamala Astete"
   },
   {
-    "rut": "12756789-9",
-    "nombre": "Ángela Navarro Núñez"
+    "rut": "16010216-0",
+    "nombre": "Benjamin Timmermann Alomar"
   },
   {
-    "rut": "12778901-K",
-    "nombre": "Rodrigo Medina Ramos"
+    "rut": "16035773-8",
+    "nombre": "Ximena Uribe Cortes"
   },
   {
-    "rut": "12801234-7",
-    "nombre": "Francisca Carrasco Molina"
+    "rut": "16038837-4",
+    "nombre": "Nelson Ivan Neira Vargas"
   },
   {
-    "rut": "12823456-1",
-    "nombre": "Andrés Araya Tapia"
+    "rut": "16157364-7",
+    "nombre": "Victor Ivan Carrasco Hernandez"
   },
   {
-    "rut": "12845678-5",
-    "nombre": "Carolina Ruiz Pino"
+    "rut": "16230064-4",
+    "nombre": "Hellen De Lourdes Pereira Roa"
   },
   {
-    "rut": "12867890-9",
-    "nombre": "Boris Cárdenas Meza"
+    "rut": "16264035-6",
+    "nombre": "Mauricio Enrique Moreno Echeverria"
   },
   {
-    "rut": "12889012-K",
-    "nombre": "Diana Vera Palma"
+    "rut": "16284280-3",
+    "nombre": "Anubis Elizabeth Contreras Ruiz"
   },
   {
-    "rut": "12912345-7",
-    "nombre": "Cristóbal Sepúlveda Benítez"
+    "rut": "16286751-2",
+    "nombre": "Rodrigo Ignacio Araneda Berna"
   },
   {
-    "rut": "12934567-1",
-    "nombre": "Elisa Gallardo Acosta"
+    "rut": "16348237-1",
+    "nombre": "Jorge Esteban Gonzalez Gutierrez"
   },
   {
-    "rut": "12956789-5",
-    "nombre": "Mario Zamora León"
+    "rut": "16348367-K",
+    "nombre": "Daniel Andres Concha Alarcon"
   },
   {
-    "rut": "12978901-9",
-    "nombre": "Valentina Lara Ibáñez"
+    "rut": "16348860-4",
+    "nombre": "David Alejandro Fernandez Sanhueza"
   },
   {
-    "rut": "13001234-K",
-    "nombre": "Felipe Henríquez Moreno"
+    "rut": "16388207-8",
+    "nombre": "Miguel Eduardo Concha Martinez"
   },
   {
-    "rut": "13023456-7",
-    "nombre": "María José Rivas Paredes"
+    "rut": "16516515-2",
+    "nombre": "Cristian Fernando Segura Faundez"
   },
   {
-    "rut": "13045678-1",
-    "nombre": "Juan Pablo Alvarado Marín"
+    "rut": "16599600-3",
+    "nombre": "Victor Alfonso Palacios Aravena"
   },
   {
-    "rut": "13067890-5",
-    "nombre": "Catalina Figueroa Navarrete"
+    "rut": "16599909-6",
+    "nombre": "Belen Abigail Bustos Sobarzo"
   },
   {
-    "rut": "13089012-9",
-    "nombre": "Diego Cáceres Astudillo"
+    "rut": "16689490-5",
+    "nombre": "Jaime Armando Barria Toledo"
   },
   {
-    "rut": "13112345-3",
-    "nombre": "Camila Peña Arias"
+    "rut": "16689609-6",
+    "nombre": "Pablo Enrique Diaz Morales"
   },
   {
-    "rut": "13134567-7",
-    "nombre": "Sebastián Olave Troncoso"
+    "rut": "16690346-7",
+    "nombre": "Alejandro Javier Manriquez Gaete"
   },
   {
-    "rut": "13156789-1",
-    "nombre": "Daniela Villalobos Escobar"
+    "rut": "16690824-8",
+    "nombre": "Ronald Vladimir Matamala Astete"
   },
   {
-    "rut": "13178901-5",
-    "nombre": "Ignacio Riffo Quezada"
+    "rut": "16760026-3",
+    "nombre": "Roman Eduardo Valdebenito Aguilera"
   },
   {
-    "rut": "13201234-9",
-    "nombre": "Sofía Cortez Olivares"
+    "rut": "16760755-1",
+    "nombre": "Hernán Enrique Vidal Carcamo"
   },
   {
-    "rut": "13223456-K",
-    "nombre": "Matías Mardones Contreras"
+    "rut": "16765176-3",
+    "nombre": "Diego Ignacio Faundez Flores"
   },
   {
-    "rut": "13245678-7",
-    "nombre": "Javiera Molina Araya"
+    "rut": "16765281-6",
+    "nombre": "Maria Jose Ortega Silva"
   },
   {
-    "rut": "13267890-1",
-    "nombre": "Tomás Bravo Cabrera"
+    "rut": "16768370-3",
+    "nombre": "Rodolfo Antonio Alarcon Valenzuela"
   },
   {
-    "rut": "13289012-5",
-    "nombre": "Josefa Salinas Tapia"
+    "rut": "16817781-k",
+    "nombre": "Jonathan Gerardo Henriquez Neira"
   },
   {
-    "rut": "13312345-9",
-    "nombre": "Benjamín Pino Cárdenas"
+    "rut": "16897590-2",
+    "nombre": "Fabian Pozo Estrada"
   },
   {
-    "rut": "13334567-3",
-    "nombre": "Isidora Meza Vera"
+    "rut": "16999705-5",
+    "nombre": "Madelaine Alejandra Salazar Berna"
   },
   {
-    "rut": "13356789-7",
-    "nombre": "Javier Palma Sepúlveda"
+    "rut": "16999851-5",
+    "nombre": "Boris Danilo Riveros Salazar"
   },
   {
-    "rut": "13378901-1",
-    "nombre": "Renata Benítez Gallardo"
+    "rut": "17000444-2",
+    "nombre": "Antonio Javier Martinez Hidalgo"
   },
   {
-    "rut": "13401234-5",
-    "nombre": "Nicolás Acosta Zamora"
+    "rut": "17075508-1",
+    "nombre": "Cristian Antonio Sepulveda Sepulveda"
   },
   {
-    "rut": "13423456-9",
-    "nombre": "Constanza León Lara"
+    "rut": "17075575-8",
+    "nombre": "Damian Camilo Olivares Concha"
   },
   {
-    "rut": "13445678-K",
-    "nombre": "Alejandro Ibáñez Henríquez"
+    "rut": "17076386-6",
+    "nombre": "Jonathan Manuel Hidalgo Leon"
   },
   {
-    "rut": "13467890-7",
-    "nombre": "Pilar Moreno Rivas"
+    "rut": "17159586-K",
+    "nombre": "Robinson  Gerald Calbullanca Viluñir"
   },
   {
-    "rut": "13489012-1",
-    "nombre": "Gonzalo Paredes Alvarado"
+    "rut": "17176331-2",
+    "nombre": "Josue Ariel Prado Alarcon"
   },
   {
-    "rut": "13512345-5",
-    "nombre": "Lorena Marín Figueroa"
+    "rut": "17223329-5",
+    "nombre": "Karin Fabiola Torres"
   },
   {
-    "rut": "13534567-9",
-    "nombre": "Pablo Navarrete Cáceres"
+    "rut": "17320808-1",
+    "nombre": "Pamela Esterlina Pena Cartes"
   },
   {
-    "rut": "13556789-3",
-    "nombre": "Fabiola Astudillo Peña"
+    "rut": "17320932-0",
+    "nombre": "Esteban Antonio Toloza Fuentealba"
   },
   {
-    "rut": "13578901-7",
-    "nombre": "Ricardo Arias Olave"
+    "rut": "17345409-0",
+    "nombre": "Nicolas Giovanni Depaoli Saravia"
   },
   {
-    "rut": "13601234-1",
-    "nombre": "Roxana Troncoso Villalobos"
+    "rut": "17347013-4",
+    "nombre": "Juan Pablo Castillo Alarcon"
   },
   {
-    "rut": "13623456-5",
-    "nombre": "Alberto Escobar Riffo"
+    "rut": "17394616-3",
+    "nombre": "Francisco  Javier Segura  Faundez"
   },
   {
-    "rut": "13645678-9",
-    "nombre": "Ximena Quezada Cortez"
+    "rut": "17394872-7",
+    "nombre": "Sebastian Alexis Palma Figueroa"
   },
   {
-    "rut": "13667890-K",
-    "nombre": "Gustavo Olivares Mardones"
+    "rut": "17445071-4",
+    "nombre": "Jose Luis Moyano Poblete"
   },
   {
-    "rut": "13689012-7",
-    "nombre": "Cecilia Contreras Molina"
+    "rut": "17445079-K",
+    "nombre": "Fernando  Javier Torres Orellana"
   },
   {
-    "rut": "13712345-1",
-    "nombre": "Ernesto Araya Bravo"
+    "rut": "17445583-K",
+    "nombre": "Rene Isaac Parra Cabrera"
   },
   {
-    "rut": "13734567-5",
-    "nombre": "Beatriz Ojeda Palma"
+    "rut": "17445631-3",
+    "nombre": "Richard Andres Carrillo Robles"
   },
   {
-    "rut": "13756789-9",
-    "nombre": "Raúl Sandoval Vega"
+    "rut": "17465672-K",
+    "nombre": "Fabian Esteban Jofre Roa"
   },
   {
-    "rut": "13778901-3",
-    "nombre": "Margarita Guzmán Ortiz"
+    "rut": "17613985-4",
+    "nombre": "Paula Fernanda Dominguez Rodriguez"
   },
   {
-    "rut": "13801234-7",
-    "nombre": "Enrique Fuentes Miranda"
+    "rut": "17615246-k",
+    "nombre": "Paulina de Fatima Fernandez Pinchart"
   },
   {
-    "rut": "13823456-1",
-    "nombre": "Alicia Pizarro Valenzuela"
+    "rut": "17616692-4",
+    "nombre": "Maria Magdalena Calfinanco Veloso"
   },
   {
-    "rut": "13845678-5",
-    "nombre": "Héctor Aguilera Ríos"
+    "rut": "17640707-7",
+    "nombre": "Fabian Andres Salas Ulloa"
   },
   {
-    "rut": "13867890-9",
-    "nombre": "Gloria Cortés Mendoza"
+    "rut": "17641204-6",
+    "nombre": "Juan Pablo Paillan Alarcon"
   },
   {
-    "rut": "13889012-K",
-    "nombre": "Jorge Díaz Torres"
+    "rut": "17647942-6",
+    "nombre": "Cristina Andrea Villar Montecino"
   },
   {
-    "rut": "13912345-7",
-    "nombre": "Luisa Herrera Flores"
+    "rut": "17709080-8",
+    "nombre": "Yerko Ricardo Olivares Reinoso"
   },
   {
-    "rut": "13934567-1",
-    "nombre": "Antonio Espinoza Morales"
+    "rut": "17862142-4",
+    "nombre": "Jose Benjamin Carrillo Castillo"
   },
   {
-    "rut": "13956789-5",
-    "nombre": "Teresa Campos Vásquez"
+    "rut": "17862536-5",
+    "nombre": "Eduardo Ignacio Paredes Fernandez"
   },
   {
-    "rut": "13978901-9",
-    "nombre": "Fernando Castro Silva"
+    "rut": "17940694-2",
+    "nombre": "Erick Daniel Burgos Pinto"
   },
   {
-    "rut": "14001234-3",
-    "nombre": "Miriam Vargas Muñoz"
+    "rut": "17969341-0",
+    "nombre": "Dario Manuel Artiga Uribe"
   },
   {
-    "rut": "14023456-7",
-    "nombre": "Omar Rojas Martínez"
+    "rut": "17969347-K",
+    "nombre": "Maria Jose Lagos Conejero"
   },
   {
-    "rut": "14045678-1",
-    "nombre": "Yasna García Reyes"
+    "rut": "17969895-1",
+    "nombre": "Gerson Omar Munoz Acevedo"
   },
   {
-    "rut": "14067890-5",
-    "nombre": "Iván Soto Fernández"
+    "rut": "18068766-1",
+    "nombre": "Jorge Esteban Opazo Flores"
   },
   {
-    "rut": "14089012-9",
-    "nombre": "Karina López González"
+    "rut": "18070019-6",
+    "nombre": "Darling Anntonella Quezada Santander"
   },
   {
-    "rut": "14112345-K",
-    "nombre": "Nelson Rodríguez Pérez"
+    "rut": "18095263-2",
+    "nombre": "Cristian Wladimir Huenuil Gajardo"
   },
   {
-    "rut": "14134567-7",
-    "nombre": "Angélica Navarro Núñez"
+    "rut": "18106288-6",
+    "nombre": "Luis Humberto Nova Montecinos"
   },
   {
-    "rut": "14156789-1",
-    "nombre": "Marco Medina Ramos"
+    "rut": "18111449-5",
+    "nombre": "Jorge Luis Contreras Aravena"
   },
   {
-    "rut": "14178901-5",
-    "nombre": "Tatiana Carrasco Molina"
+    "rut": "18135083-0",
+    "nombre": "Alvaro Javier Ormazabal Saez"
   },
   {
-    "rut": "14201234-9",
-    "nombre": "Óscar Araya Tapia"
+    "rut": "18135237-k",
+    "nombre": "Javier Leandro Arevalo Matamala"
   },
   {
-    "rut": "14223456-K",
-    "nombre": "Mirna Ruiz Pino"
+    "rut": "18137313-K",
+    "nombre": "Ricardo Alexis Amaya Ruiz"
   },
   {
-    "rut": "14245678-6",
-    "nombre": "Wladimir Cárdenas Meza"
+    "rut": "18142551-2",
+    "nombre": "Katherine Rossner Acuna"
   },
   {
-    "rut": "14267890-0",
-    "nombre": "Liliana Vera Palma"
+    "rut": "18154434-1",
+    "nombre": "Josip Franko Zivkovic Zencovich"
   },
   {
-    "rut": "14289012-4",
-    "nombre": "Cristián Sepúlveda Benítez"
+    "rut": "18262091-2",
+    "nombre": "Daniela Raquel Cortes del Pino"
   },
   {
-    "rut": "14312345-8",
-    "nombre": "Rebeca Gallardo Acosta"
+    "rut": "18315231-9",
+    "nombre": "Jonatan Manuel Antillanca Albornoz"
   },
   {
-    "rut": "14334567-2",
-    "nombre": "Leonardo Zamora León"
+    "rut": "18384043-6",
+    "nombre": "Jose Manuel Duran Pradena"
   },
   {
-    "rut": "14356789-6",
-    "nombre": "Nicole Lara Ibáñez"
+    "rut": "18404775-6",
+    "nombre": "Gonzalo Alexis Fernandez Medina"
   },
   {
-    "rut": "14378901-9",
-    "nombre": "Boris Henríquez Moreno"
+    "rut": "18412747-4",
+    "nombre": "Karin Solange Neculhueque Barrera"
   },
   {
-    "rut": "14401234-3",
-    "nombre": "Diana Rivas Paredes"
+    "rut": "18414661-4",
+    "nombre": "Roberto Sebastian Erices Antil"
   },
   {
-    "rut": "14423456-7",
-    "nombre": "Patricio Alvarado Marín"
+    "rut": "18415090-5",
+    "nombre": "Alicia Andrea Reyes Lara"
   },
   {
-    "rut": "16155479-0",
-    "nombre": "Juan Maurelia"
+    "rut": "18415111-1",
+    "nombre": "Pablo Antonio Sanhueza Celedon"
   },
   {
-    "rut": "14445678-1",
-    "nombre": "Elisa Figueroa Navarrete"
+    "rut": "18433957-9",
+    "nombre": "Alejandro Isaac Alarcón Ferreira"
   },
   {
-    "rut": "14467890-5",
-    "nombre": "Mario Cáceres Astudillo"
+    "rut": "18433999-4",
+    "nombre": "Claudio Eduardo Garreton Ramirez"
   },
   {
-    "rut": "14489012-9",
-    "nombre": "Verena Peña Arias"
+    "rut": "18500193-8",
+    "nombre": "Alejandro Nicolás Monsalve Monsalve"
   },
   {
-    "rut": "14512345-K",
-    "nombre": "Carlos Olave Troncoso"
+    "rut": "18500791-K",
+    "nombre": "Jorge Alexis Navidad Espinoza"
   },
   {
-    "rut": "14534567-7",
-    "nombre": "Andrea Villalobos Escobar"
+    "rut": "18501254-9",
+    "nombre": "Nixo Kenjiro Jara Rodriguez"
   },
   {
-    "rut": "14556789-1",
-    "nombre": "Juan Carlos González Pérez"
+    "rut": "18677786-7",
+    "nombre": "Constanza Daniela Pina Onate"
   },
   {
-    "rut": "14578901-5",
-    "nombre": "María Fernanda Soto Castro"
+    "rut": "18745263-5",
+    "nombre": "Patricio Moises Carvallo Reyes"
   },
   {
-    "rut": "14601234-9",
-    "nombre": "Luis Alberto Silva Vargas"
+    "rut": "18808780-9",
+    "nombre": "FELIPE ANDRE ALARCON PUENTES"
   },
   {
-    "rut": "14623456-3",
-    "nombre": "Ana María Muñoz Rojas"
+    "rut": "18812197-7",
+    "nombre": "Ignacio Andres Mora Zurita"
   },
   {
-    "rut": "14645678-7",
-    "nombre": "Francisco Javier Martínez García"
+    "rut": "18821255-7",
+    "nombre": "Daniel Eliezer Morales Martinez"
   },
   {
-    "rut": "14667890-1",
-    "nombre": "Paula Andrea Reyes Díaz"
+    "rut": "18821986-1",
+    "nombre": "Jesus Eduardo Cruz Mella"
   },
   {
-    "rut": "14689012-5",
-    "nombre": "José Miguel Torres Herrera"
+    "rut": "18822040-1",
+    "nombre": "Fabian Omar Kulm Almuna"
   },
   {
-    "rut": "14712345-9",
-    "nombre": "Sandra Patricia Flores Espinoza"
+    "rut": "18822194-7",
+    "nombre": "Oscar Ivan Gonzalez Espinoza"
   },
   {
-    "rut": "14734567-K",
-    "nombre": "Pedro Andrés Morales Campos"
+    "rut": "18822211-0",
+    "nombre": "IGNACIO ALEJANDRO ACEITON BUSTOS"
   },
   {
-    "rut": "14756789-6",
-    "nombre": "Claudia Andrea Vásquez Guzmán"
+    "rut": "18965086-8",
+    "nombre": "Kamila Alexandra Riquelme Vidal"
   },
   {
-    "rut": "14778901-0",
-    "nombre": "Andrés Felipe Ortiz Navarro"
+    "rut": "19045554-8",
+    "nombre": "Ariel Ismael Antillanca Albornoz"
   },
   {
-    "rut": "14801234-4",
-    "nombre": "Carolina Isabel Núñez Fuentes"
+    "rut": "19052025-0",
+    "nombre": "Brayan Liverson Martinez"
   },
   {
-    "rut": "14823456-8",
-    "nombre": "Ricardo Antonio Miranda Pizarro"
+    "rut": "19052834-0",
+    "nombre": "Diego Kevin Jordin Altamirano Hidalgo"
   },
   {
-    "rut": "14845678-2",
-    "nombre": "Verónica Carmen Valenzuela Aguilera"
+    "rut": "19053034-5",
+    "nombre": "Cesar Gabriel Ventura Saavedra"
   },
   {
-    "rut": "14867890-6",
-    "nombre": "Roberto Carlos Ríos Cortés"
+    "rut": "19073008-5",
+    "nombre": "Camila Andrea Osorio Segura"
   },
   {
-    "rut": "14889012-9",
-    "nombre": "Patricia Elena Mendoza Sandoval"
+    "rut": "19089856-3",
+    "nombre": "Valentina Valdes Sanhueza"
   },
   {
-    "rut": "14912345-3",
-    "nombre": "Pablo Ignacio Vega Jiménez"
+    "rut": "19091905-6",
+    "nombre": "Rodrigo Agustin Landa Cid"
   },
   {
-    "rut": "14934567-7",
-    "nombre": "Isabel Rosa Hidalgo Medina"
+    "rut": "19108216-8",
+    "nombre": "Pablo Ignacio Campos Crisosto"
   },
   {
-    "rut": "14956789-1",
-    "nombre": "Rodrigo Esteban Ramos Carrasco"
+    "rut": "19109201-5",
+    "nombre": "Ayline Elizabeth Sufray Vasquez"
   },
   {
-    "rut": "14978901-5",
-    "nombre": "Carmen Gloria Molina Araya"
+    "rut": "19109519-7",
+    "nombre": "Alfonso Ernesto Perez Castro"
   },
   {
-    "rut": "15001234-9",
-    "nombre": "Diego Alejandro Bravo Ojeda"
+    "rut": "19121479-K",
+    "nombre": "Carolina Belén Fuentealba Escalona"
   },
   {
-    "rut": "15023456-K",
-    "nombre": "Rosa Elena Cabrera Salinas"
+    "rut": "19127862-3",
+    "nombre": "Lissette Thalia Valladares Castillo"
   },
   {
-    "rut": "15045678-6",
-    "nombre": "Felipe Hernán Tapia Ruiz"
+    "rut": "19139169-1",
+    "nombre": "Hector Manuel Carrasco Torres"
   },
   {
-    "rut": "15067890-0",
-    "nombre": "Elena Paz Pino Cárdenas"
+    "rut": "19297845-9",
+    "nombre": "Juan Andres Cea Aguirre"
   },
   {
-    "rut": "15089012-4",
-    "nombre": "Sebastián Camilo Meza Vera"
+    "rut": "19334186-1",
+    "nombre": "Francisco Ignacio Cabezas Lermanda"
   },
   {
-    "rut": "15112345-8",
-    "nombre": "Laura Soledad Palma Sepúlveda"
+    "rut": "19414323-0",
+    "nombre": "Cristian Felipe Eduardo Dominguez Monroy"
   },
   {
-    "rut": "15134567-2",
-    "nombre": "Ignacio Mauricio Benítez Gallardo"
+    "rut": "19416516-1",
+    "nombre": "Diego Tomas Armando Ramos Hellman"
   },
   {
-    "rut": "15156789-6",
-    "nombre": "Valentina Paz Acosta Zamora"
+    "rut": "19508162-K",
+    "nombre": "María Constanza Ramírez Miranda"
   },
   {
-    "rut": "15178901-9",
-    "nombre": "Nicolás Eduardo León Lara"
+    "rut": "19508590-0",
+    "nombre": "Nicolas Andres Herrera Garrido"
   },
   {
-    "rut": "15201234-3",
-    "nombre": "Sofía Lorena Ibáñez Henríquez"
+    "rut": "19531208-7",
+    "nombre": "Sebastian Esteban Munoz Toledo"
   },
   {
-    "rut": "15223456-7",
-    "nombre": "Alejandro Rodrigo Moreno Rivas"
+    "rut": "19533835-3",
+    "nombre": "Pablo Andres Ventura Saavedra"
   },
   {
-    "rut": "15245678-1",
-    "nombre": "Camila Ximena Paredes Alvarado"
+    "rut": "19578447-7",
+    "nombre": "Bastian Alonso Paredes Paredes"
   },
   {
-    "rut": "15267890-5",
-    "nombre": "Gonzalo Patricio Marín Figueroa"
+    "rut": "19578529-5",
+    "nombre": "Geraldine Camila Troncoso Carrillo"
   },
   {
-    "rut": "15289012-9",
-    "nombre": "Daniela Nicole Navarrete Cáceres"
+    "rut": "19598455-7",
+    "nombre": "Olivia Paulina Mahn Perez"
   },
   {
-    "rut": "15312345-K",
-    "nombre": "Eduardo Marcelo Astudillo Peña"
+    "rut": "19599393-9",
+    "nombre": "Matias Felipe Nunez"
   },
   {
-    "rut": "15334567-7",
-    "nombre": "Francisca Belén Arias Olave"
+    "rut": "19652130-5",
+    "nombre": "Alfredo Ignacio Burgos Irarrazaval"
   },
   {
-    "rut": "15356789-1",
-    "nombre": "Mauricio Andrés Troncoso Villalobos"
+    "rut": "19742314-5",
+    "nombre": "Alex Benjamin Fuentes Figueroa"
   },
   {
-    "rut": "15378901-5",
-    "nombre": "Javiera Catalina Escobar Riffo"
+    "rut": "19762613-5",
+    "nombre": "Carla Sofía Figueroa Torres"
   },
   {
-    "rut": "15401234-9",
-    "nombre": "Marcelo Sergio Quezada Cortez"
+    "rut": "19767795-3",
+    "nombre": "Juan Pablo Ignacio Saez Saez"
   },
   {
-    "rut": "15423456-3",
-    "nombre": "Catalina Paz Olivares Mardones"
+    "rut": "19798532-1",
+    "nombre": "Francisca Carolina Jara Yevenes"
   },
   {
-    "rut": "15445678-7",
-    "nombre": "Sergio Hernán Contreras Molina"
+    "rut": "19799729-K",
+    "nombre": "Jose Ignacio Valenzuela Contreras"
   },
   {
-    "rut": "15467890-1",
-    "nombre": "Gabriela Vanessa Araya Bravo"
+    "rut": "19799766-4",
+    "nombre": "Madeling Michel Bravo Avendano"
   },
   {
-    "rut": "15489012-5",
-    "nombre": "Daniel Rodrigo Ojeda Palma"
+    "rut": "19812443-5",
+    "nombre": "Walter Ignacio Molina Villarroel"
   },
   {
-    "rut": "15512345-9",
-    "nombre": "Natalia Alejandra Sandoval Vega"
+    "rut": "19813133-4",
+    "nombre": "Camila Fernanda Rozas Bacigaluppi"
   },
   {
-    "rut": "15534567-K",
-    "nombre": "Matías Ignacio Guzmán Ortiz"
+    "rut": "19826824-0",
+    "nombre": "Ignacio Eduardo Soto Mella"
+  },
+  {
+    "rut": "19827338-4",
+    "nombre": "Mauro Andreas Sanhueza Hernandez"
+  },
+  {
+    "rut": "19895721-6",
+    "nombre": "Javiera Perez Zambrano"
+  },
+  {
+    "rut": "19914839-7",
+    "nombre": "Matias Esteban Gutierrez Henriquez"
+  },
+  {
+    "rut": "20014718-9",
+    "nombre": "Sebastian Ignacio Almonacid Henriquez"
+  },
+  {
+    "rut": "20082891-7",
+    "nombre": "Pedro Ricardo Braganza Espinoza"
+  },
+  {
+    "rut": "20111915-4",
+    "nombre": "Gonzalo Andes Ramirez Lagos"
+  },
+  {
+    "rut": "20125493-0",
+    "nombre": "SCARLET JAZMIN GARCES VENEGAS"
+  },
+  {
+    "rut": "20125514-7",
+    "nombre": "Camila Yordana Cuevas Sepulveda"
+  },
+  {
+    "rut": "20125836-7",
+    "nombre": "Camila Grimanesa Rubilar Fernandez"
+  },
+  {
+    "rut": "20156173-6",
+    "nombre": "Matias Alejandro Merino Gallardo"
+  },
+  {
+    "rut": "20194602-6",
+    "nombre": "Roky Isaias Nuzdel Acuna"
+  },
+  {
+    "rut": "20258195-1",
+    "nombre": "Felipe Benjamín Salgado Henríquez"
+  },
+  {
+    "rut": "20539758-2",
+    "nombre": "Jorge Antonio Ruiz Oyarzo"
+  },
+  {
+    "rut": "20738849-1",
+    "nombre": "Cesar Ruben Martinez Villanueva"
+  },
+  {
+    "rut": "20751200-1",
+    "nombre": "Joel Nicolás Aburto Medina"
+  },
+  {
+    "rut": "20922231-0",
+    "nombre": "Giovanni Alejandro Necuñir Oyarzo"
+  },
+  {
+    "rut": "21606643-K",
+    "nombre": "Ignacio Antonio Sepulveda Quiñilen"
+  },
+  {
+    "rut": "21817192-3",
+    "nombre": "Ignacio Andres Arratia Aillon"
+  },
+  {
+    "rut": "22314937-5",
+    "nombre": "Manuel Enrique Canon Prado"
+  },
+  {
+    "rut": "23975351-5",
+    "nombre": "FABIANE ZWIRTES CAVALHEIRO"
+  },
+  {
+    "rut": "24165925-9",
+    "nombre": "Catalina Gonzalez Cifuentes"
+  },
+  {
+    "rut": "25566016-0",
+    "nombre": "Jesus Carreño Mendez"
+  },
+  {
+    "rut": "25670862-0",
+    "nombre": "Wilma Rocio Hernandez Rodriguez"
+  },
+  {
+    "rut": "26189873-K",
+    "nombre": "Jonathan Jose Sanelli Valecillo"
+  },
+  {
+    "rut": "26506614-3",
+    "nombre": "Eduardo Andres Cubillan Torres"
+  },
+  {
+    "rut": "26522817-8",
+    "nombre": "Orlando Jose Monasterios Ramirez"
+  },
+  {
+    "rut": "26963910-5",
+    "nombre": "Andreina Elimar Rondon Infante"
+  },
+  {
+    "rut": "27065795-8",
+    "nombre": "Marieen Desiree Gomez Sequera"
+  },
+  {
+    "rut": "27081875-7",
+    "nombre": "Sindy Maria Espina Perez"
+  },
+  {
+    "rut": "27099747-3",
+    "nombre": "Daniela de los Angeles Luzardo Lopez"
+  },
+  {
+    "rut": "27178035-4",
+    "nombre": "Juan  Jose Meza Pereyra"
+  },
+  {
+    "rut": "27999417-5",
+    "nombre": "Maria Eugenia Sulbaran Pena"
+  },
+  {
+    "rut": "20125935-5",
+    "nombre": "Juliana Cheuque"
+  },
+  {
+    "rut": "19091037-7",
+    "nombre": "Ivania Arriagada"
+  },
+  {
+    "rut": "26447007-2",
+    "nombre": "Chriss Offerman"
+  },
+  {
+    "rut": "15855261-2",
+    "nombre": "Carlos Vera"
+  },
+  {
+    "rut": "17897571-4",
+    "nombre": "Jose Salazar"
+  },
+  {
+    "rut": "17862449-0",
+    "nombre": "Lissette Vega"
+  },
+  {
+    "rut": "22182465-2",
+    "nombre": "Basilia Alcantara"
+  },
+  {
+    "rut": "17900561-1",
+    "nombre": "Diego Cartes"
+  },
+  {
+    "rut": "18822053-3",
+    "nombre": "Mitchel Lillo"
+  },
+  {
+    "rut": "15648633-7",
+    "nombre": "Williams Fritz"
   }
 ]
